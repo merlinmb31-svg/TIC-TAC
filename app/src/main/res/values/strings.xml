@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Neon Tic Tac Toe</string>
+
+    <!-- Home Screen -->
+    <string name="home_title_neon">NEON</string>
+    <string name="home_title_tictactoe">TIC TAC TOE</string>
+    <string name="home_title_full">NEON TIC TAC TOE</string>
+    <string name="home_subtitle">THINK. PLAY. WIN.</string>
+    <string name="mode_play_friend">PLAY WITH FRIEND</string>
+    <string name="mode_play_friend_desc">Local 2-player duel on one device</string>
+    <string name="mode_play_ai">PLAY AGAINST AI</string>
+    <string name="mode_play_ai_desc">Unbeatable Minimax engine</string>
+    <string name="score_panel_title">CAREER SCOREBOARD</string>
+    <string name="score_label_player_x">PLAYER X</string>
+    <string name="score_label_player_o_ai">O / AI</string>
+    <string name="score_label_player_o">PLAYER O</string>
+    <string name="score_label_ai">AI ENGINE</string>
+    <string name="score_label_you">YOU (X)</string>
+    <string name="score_label_draws">DRAWS</string>
+    <string name="action_reset_scores">Reset Scores</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_back_home">Back to Home</string>
+    <string name="cd_restart_game">Restart Game</string>
+
+    <!-- Gameplay -->
+    <string name="mode_badge_friend">2P LOCAL</string>
+    <string name="mode_badge_ai">VS AI</string>
+    <string name="turn_player_x">PLAYER X TURN</string>
+    <string name="turn_player_o">PLAYER O TURN</string>
+    <string name="turn_your_turn">YOUR TURN</string>
+    <string name="turn_ai_thinking">AI THINKING…</string>
+    <string name="action_restart_game">Restart Game</string>
+    <string name="action_back_home">Home</string>
+    <string name="cd_cell_empty">Row %1$d, Column %2$d, empty</string>
+    <string name="cd_cell_occupied">Row %1$d, Column %2$d, %3$s</string>
+
+    <!-- Result Overlay -->
+    <string name="result_you_win">YOU WIN!</string>
+    <string name="result_ai_wins">AI WINS!</string>
+    <string name="result_player_x_wins">PLAYER X WINS!</string>
+    <string name="result_player_o_wins">PLAYER O WINS!</string>
+    <string name="result_draw">IT\'S A DRAW!</string>
+    <string name="result_subtitle_win">Three in a row locked in.</string>
+    <string name="result_subtitle_ai_win">The Minimax engine outsmarted this round.</string>
+    <string name="result_subtitle_draw">Perfect play from both sides.</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_return_home">RETURN HOME</string>
+
+    <!-- Reset Confirmation Dialog -->
+    <string name="dialog_reset_title">Reset All Scores?</string>
+    <string name="dialog_reset_message">This will permanently clear Player X wins, Player O / AI wins, and Draws back to zero.</string>
+    <string name="dialog_confirm_reset">Reset</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_section_feedback">AUDIO &amp; HAPTICS</string>
+    <string name="settings_sound_title">Sound Effects</string>
+    <string name="settings_sound_desc">Synthesized neon tones for moves and results</string>
+    <string name="settings_vibration_title">Vibration</string>
+    <string name="settings_vibration_desc">Tactile haptic feedback on cell taps</string>
+    <string name="settings_section_data">SCORE DATA</string>
+    <string name="settings_reset_title">Reset All Scores</string>
+    <string name="settings_reset_desc">Clear saved wins and draws stored on this device</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_about_title">NEON TIC TAC TOE</string>
+    <string name="settings_about_version">Version 1.0 • Offline Native Edition</string>
+    <string name="settings_about_body">Classic 3×3 strategy reimagined with a dark neon aesthetic. Challenge a friend on the same device or test your skill against an optimal Minimax AI opponent that plays flawlessly every move.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Neon Tic Tac Toe",
+  "description": "A sleek neon dark-mode Tic-Tac-Toe game featuring local two-player matches and an unbeatable Minimax AI opponent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
